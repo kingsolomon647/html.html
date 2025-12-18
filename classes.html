@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head><title>classes in JS</title></head>
+    <body>
+        <h2>javascript Classes</h2>
+        <p>classes is the blueprint of an object</p>
+        <p id="s1"></p>
+        <p id="s2"></p>
+        <script>
+         class student{
+            constructor(name,year){
+                this.name=name;
+                this.year=year;
+            }
+
+            age(){
+                let date=new Date();
+                return date.getFullYear()-this.year;
+            }
+         }
+         student1=new student("Jaddua",2015)
+         student2=new student("aparna",2000)
+         document.getElementById("s1").innerHTML="my name is "+student1.name+" and my name is" + student1.age()
+         document.getElementById("s2").innerHTML="my name is "+student2.name+" and my age is" + student2.age()
+        </script>
+    </body>
+</html>
